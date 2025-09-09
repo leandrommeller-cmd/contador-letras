@@ -1,0 +1,37 @@
+---------
+PROBLEMA:
+---------
+
+El usuario quiere saber cuántas letras tiene una palabra
+
+
+
+----------
+ALGORITMO:
+----------
+
+1. Solicitar al usuario que ingrese la palabra
+2. Contar la cantidad de letras que tiene la palabra
+3. Mostrar la cantidad de letras obtenida
+
+
+
+-------------
+PSEUDOCÓDIGO:
+-------------
+
+Inicio
+
+    \\ Paso 1: solicitar el ingreso de la palabra
+    Crear variable -palabra- 
+    Mostrar "Por favor, ingrese una palabra: "
+    Leer valor ingresado y asignarlo a variable -palabra-
+
+    \\ Paso 2: Contar las letras
+    Crear variable -letras-
+    Contar letras en variable -palabra- y asignar el valor obtenido a variable -letras-
+
+    \\ Paso 3: Mostrar la cantidad de letras
+    Mostrar "La palabra" -palabra- "tiene" -letras- "letras."
+
+Fin
